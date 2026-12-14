@@ -1,0 +1,8 @@
+Aprendizados
+Durante o desenvolvimento foram explorados:
+
+Criação de agentes especializados
+Comunicação entre agentes
+Compartilhamento de contexto entre tarefas
+Integração do CrewAI com Gemini
+Execução assíncrona com kickoff_async()
